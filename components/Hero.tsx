@@ -24,7 +24,7 @@ Return Date: ${returnDate || "Flexible"}`;
   return (
     <section
       id="home"
-      className="relative flex min-h-[92vh] items-center overflow-hidden pt-28 pb-20"
+      className="relative flex min-h-[92vh] items-center overflow-hidden pt-24 pb-16 sm:pt-28 sm:pb-20"
     >
       <Image
         src="/cars/hero-bg.jpg"
@@ -36,7 +36,7 @@ Return Date: ${returnDate || "Flexible"}`;
       />
       <div className="absolute inset-0 bg-gradient-to-br from-brand-navy/92 via-brand-navy/75 to-[#0a3d8f]/55" />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-10 px-6 lg:grid-cols-[1.15fr_0.85fr]">
+      <div className="relative z-10 mx-auto grid w-full max-w-6xl items-center gap-8 px-4 sm:gap-10 sm:px-6 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="text-white">
           <span className="glass-dark mb-5 inline-flex items-center gap-2 !rounded-full px-4 py-1.5 text-sm font-bold text-white/95">
             <ShieldCheck size={16} className="text-brand-orange" />
@@ -66,17 +66,17 @@ Return Date: ${returnDate || "Flexible"}`;
             </a>
           </div>
 
-          <div className="mt-10 grid grid-cols-3 gap-4 border-t border-white/20 pt-6 text-sm">
+          <div className="mt-10 grid grid-cols-3 gap-3 border-t border-white/20 pt-6 text-xs sm:gap-4 sm:text-sm">
             <div>
-              <p className="text-2xl font-extrabold text-white">₹1,200</p>
+              <p className="text-xl font-extrabold text-white sm:text-2xl">₹1,200</p>
               <p className="text-white/75">Starting / day</p>
             </div>
             <div>
-              <p className="text-2xl font-extrabold text-white">Zero</p>
+              <p className="text-xl font-extrabold text-white sm:text-2xl">Zero</p>
               <p className="text-white/75">Hidden charges</p>
             </div>
             <div>
-              <p className="text-2xl font-extrabold text-white">24×7</p>
+              <p className="text-xl font-extrabold text-white sm:text-2xl">24×7</p>
               <p className="text-white/75">Roadside assist</p>
             </div>
           </div>
